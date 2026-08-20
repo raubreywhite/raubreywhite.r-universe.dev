@@ -1,4 +1,5 @@
 [
-  { "package": "org",  "url": "https://github.com/raubreywhite/org" },
+  { "package": "cohort", "url": "https://github.com/raubreywhite/cohort" },
+  { "package": "org", "url": "https://github.com/raubreywhite/org" },
   { "package": "plnr", "url": "https://github.com/raubreywhite/plnr" }
 ]
