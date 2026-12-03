@@ -3,5 +3,6 @@
   { "package": "cohort", "url": "https://github.com/raubreywhite/cohort" },
   { "package": "org", "url": "https://github.com/raubreywhite/org" },
   { "package": "pbn", "url": "https://github.com/raubreywhite/pbn" },
-  { "package": "plnr", "url": "https://github.com/raubreywhite/plnr" }
+  { "package": "plnr", "url": "https://github.com/raubreywhite/plnr" },
+  { "package": "writeit", "url": "https://github.com/raubreywhite/writeit" }
 ]
